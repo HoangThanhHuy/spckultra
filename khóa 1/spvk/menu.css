@@ -1,0 +1,91 @@
+*{
+    margin:0;/*xóa khoảng cách bên ngoài của thẻ*/
+    padding:0;/*tạo khoảng cách bên trong*/
+    box-sizing:border-box;/*giúp căn cả cr và cngang*/
+    font-family:Arial, sans-serif;
+}
+.dangxuat{
+    padding:12px 25px;
+    border-radius:12px;
+
+    background:red;
+    color:white;
+    text-decoration:none;
+    display:inline-block;/*giúp các thẻ nằm trên 1 hàng mà vẫn có thể căn chỉnh*/
+}
+.reading h3{
+    margin-bottom:25px;
+    font-size:35px;
+    color:rgb(4, 83, 255);
+}
+h1{
+color: #3801ff;
+text-shadow: 0 0 10px rgb(0, 8, 255), 0 0 25px rgb(34, 0, 255);
+}
+body{
+    background: black;
+}
+header{
+    display:flex;
+    justify-content:space-between;/*phân bố thẻ chiều ngang*/
+    align-items:center;
+    padding:25px 60px;
+}
+header h1{
+    color:rgb(0, 34, 255);
+    font-size:45px;
+}
+nav a{
+    color:rgb(51, 6, 255);
+    text-decoration:none;/*xóa phần trang trí*/
+    margin-left:25px;/*căn bên trái*/
+    transition:0.3s;
+}
+nav a:hover{
+    color:rgb(17, 0, 255);
+}
+.reading{
+    padding:40px 80px;/*khoảng cách trong thẻ*/
+}
+.reading h2{
+    margin-bottom:25px;/*khoảng cách phía dưới thẻ*/
+    font-size:35px;
+}
+.reading-row{
+    display:flex;
+    gap:20px;/*khoảng cách giữa các thẻ*/
+    flex-wrap:wrap;/*cho thẻ xuống khi k đủ chỗ*/
+}
+.card{
+    width:151px;
+    height:200px;
+    border-color: #ab9adf;
+    background:#363c905c;
+    box-shadow: 0 0 20px rgb(81, 60, 176);
+    display:flex;/*xếp thẻ theo hàng ngang*/
+    justify-content:center;
+    align-items:center;
+    font-size:50px;
+    border-radius:8px;
+    transition:0.3s;/*giúp hiệu ứng mượt hơn*/
+}
+.card:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgb(20, 219, 241);
+}
+.search-box input{
+    width:250px;
+    padding:12px;
+
+    border:none;
+    border-radius:8px;
+    outline:none;/*xóa viền*/
+}
+.search-box button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    background:rgb(77, 19, 204);
+    color:white;
+    cursor:pointer;
+}

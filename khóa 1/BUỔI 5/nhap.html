@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dangnhap</title>
+</head>
+<body>
+    <h1>login</h1>
+    <h2>USERNAME</h2>
+<div class="username" id="ThanhHoa">
+   <input type="text" id="Huy">
+
+</div>
+<h3>PASSWORD</h3>
+<div class="password" id="ThanhHoa">
+   <input type="password" id="Huy">
+
+</div>
+<br>
+<br>
+<div class="xacnhan" id="corfim">
+    <input type="button" id="Long" value="accept" onClick="Tay()">
+</div>
+<script>
+    function Tay(){
+        const huydeogay = document.getElementById("Huy").value;
+        alert("bạn đã đăng nhập thành công 🎉🎉🎉");
+    }
+    function Tay2(){
+        const longdeogay = document.getElementById("Long").value;
+        alert(longdeogay);
+    }
+</script>
+</body>
+</html>
